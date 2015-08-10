@@ -5,7 +5,6 @@ The root directory contains the following subdirectories:
 - `_common` - files common to all applications.
 - `_environments` - environment configs.
 - `_init` - contains initialization scripts
-
 - `backend` - backend web application.
 - `console` - console application.
 - `frontend` - frontend web application.
