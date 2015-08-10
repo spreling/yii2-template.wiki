@@ -33,7 +33,3 @@ Parameters are read in the following order:
 - `frontend/engine/config/params-local.php`
 
 The later config file overrides the former.
-
-Here's the full scheme:
-
-![Advanced application configs](images/advanced-app-configs.png)
