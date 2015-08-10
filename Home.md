@@ -17,17 +17,17 @@ It also goes a bit further regarding features and provides essential database, s
 Getting Started
 ---------------
 
-* [Installation](start-installation.md)
-* [Difference from basic project template](start-comparison.md)
-* [Configuring Composer](start-composer.md)
+* [Installation](wiki/installation)
+* [Difference from basic project template](wiki/Difference-from-basic-project-template)
+* [Configuring Composer](wiki/Configuring-Composer)
 
 Structure
 ---------
 
-* [Directories](structure-directories.md)
-* [Predefined path aliases](structure-path-aliases.md)
+* [Directories](wiki/Directories)
+* [Predefined path aliases](wiki/Predefined-path-aliases)
 * [Applications](wiki/Applications)
-* [Configuration and environments](structure-environments.md)
+* [Configuration and environments](wiki/Configuration-and-environments)
 
 Additional Topics
 -----------------
