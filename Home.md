@@ -13,3 +13,23 @@ idea of Modules and all the components even the core ones are wrapt in modules. 
 of pre build modules in this skeleton to quick build a website.
 
 It also goes a bit further regarding features and provides essential database, signup and password restore out of the box.
+
+Getting Started
+---------------
+
+* [Installation](start-installation.md)
+* [Difference from basic project template](start-comparison.md)
+* [Configuring Composer](start-composer.md)
+
+Structure
+---------
+
+* [Directories](structure-directories.md)
+* [Predefined path aliases](structure-path-aliases.md)
+* [Applications](structure-applications.md)
+* [Configuration and environments](structure-environments.md)
+
+Additional Topics
+-----------------
+
+* [Creating links from backend to frontend](topic-link-backend-frontend.md)
