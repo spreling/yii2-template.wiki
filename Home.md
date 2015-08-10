@@ -32,4 +32,4 @@ Structure
 Additional Topics
 -----------------
 
-* [Creating links from backend to frontend](topic-link-backend-frontend.md)
+* [Creating links from backend to frontend](wiki/Creating-links-from-backend-to-frontend)
