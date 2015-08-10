@@ -26,7 +26,7 @@ Structure
 
 * [Directories](structure-directories.md)
 * [Predefined path aliases](structure-path-aliases.md)
-* [Applications](structure-applications.md)
+* [Applications](wiki/Applications)
 * [Configuration and environments](structure-environments.md)
 
 Additional Topics
